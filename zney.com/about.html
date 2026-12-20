@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О нас — Zney</title>
+  <meta name="description" content="Как появился Zney, кто его делает и где следить за проектом.">
+  <meta name="theme-color" content="#035720">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="page-about">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="sky-light" aria-hidden="true"></div>
+  <canvas id="dust" class="dust" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Zney — на главную">
+      <img class="brand-logo" src="assets/logo.png" width="44" height="44" alt="">
+      <span class="brand-name">Zney</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="download.html">Скачать</a>
+      <a class="nav-link" href="support.html">Поддержка</a>
+      <a class="nav-link is-active" href="about.html" aria-current="page">О нас</a>
+      <a class="nav-link nav-link--accent" href="donate.html">Поддержать проект</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page">
+      <div class="page-hero">
+        <h1 class="page-title reveal" style="--delay: 120ms">О нас</h1>
+      </div>
+
+      <div class="page-body">
+        <section class="text-panel panel reveal" style="--delay: 260ms" aria-label="Как сделан Zney">
+          <p class="notice notice--strong">Внимание! Игровой движок для создания игр Zney был разработан с помощью нейросети, поэтому с Zney могут быть баги, но мы исправим все баги.</p>
+          <p>Проект был разработан в качестве эксперимента: проверить, на что способна нейросеть. Zney был разработан нейросетью MultiTool и одним человеком. Несмотря на это, движок будет обновляться и получать обновления.</p>
+        </section>
+
+        <h2 class="subheading reveal" style="--delay: 380ms">Где следить за проектом</h2>
+        <div class="social-grid">
+          <a class="social-card reveal" style="--delay: 440ms" href="https://www.youtube.com/@znatok1234" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="social-name">YouTube</span>
+              <span class="social-handle">@znatok1234</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+          <a class="social-card reveal" style="--delay: 500ms" href="https://www.tiktok.com/@_znatok_?_r=1&amp;_t=ZS-9CMaaQ1h4y5" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="social-name">TikTok</span>
+              <span class="social-handle">@_znatok_</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+          <a class="social-card reveal" style="--delay: 560ms" href="https://fortport.ru/profile?id=1785513798241" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="social-name">Fortport</span>
+              <span class="social-handle">Профиль автора</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+          <a class="social-card reveal" style="--delay: 620ms" href="https://t.me/ZnatArium" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="social-name">Telegram</span>
+              <span class="social-handle">@ZnatArium</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <p class="beta-note reveal" style="--delay: 680ms">Нашли ошибку или есть идея? Напишите на <a href="mailto:znatarium@mail.ru" style="color: var(--sun)">znatarium@mail.ru</a> или загляните на страницу <a href="support.html" style="color: var(--sun)">«Поддержка»</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Zney Engine 2026</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <span>made in ZnatArium</span>
+    </div>
+  </footer>
+
+  <div id="copy-status" class="sr-only" aria-live="polite"></div>
+  <script src="assets/site.js"></script>
+</body>
+</html>
